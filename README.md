@@ -1,2 +1,2 @@
-# my-git-practice
-123
+# My Git Practice
+Практична робота з GitHub
